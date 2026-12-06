@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "type": "single",
+    "text": "Hur många erkända hundraser har blå eller blåsvart tunga? (blandraser ej inräknade)",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 2,
+    "type": "single",
+    "text": "Vilken är världens snabbaste hundras?",
+    "options": [
+      "Malinois",
+      "Greyhound",
+      "Dalmatin",
+      "Saluki"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "type": "multiple",
+    "text": "Vilken/Vilka av dessa raser är vallhundar",
+    "options": [
+      "Golden Retriever",
+      "Puli",
+      "Cairn Terrier",
+      "Border Collie"
+    ],
+    "answer": [
+      1,
+      3
+    ]
+  },
+    {
+      "id": 4,
+      "type": "single",
+      "text": "Vilken av dessa raser är ännu inte erkända av Svenska Kennel Klubben, SKK. (år 2026)?",
+      "options": [
+        "Shar Pei",
+        "Cockapoo",
+        "Pumi",
+        "Eurasier"
+      ],
+      "answer": 1
+    },
+  {
+    "id": 5,
+    "type": "text",
+    "text": "Vad kallas hundsporten där hunden ska ta sig igenom en hinderbana med bland annat hopp, tunnlar och gungbrädor?",
+    "answer": "agility",
+    "placeholder": "Skriv ditt svar här..."
+  },
+  {
+    "id": 6,
+    "type": "boolean",
+    "text": "En chihuahua är en mellanstor hundras.",
+    "answer": false
+  },
+  {
+    "id": 7,
+    "type": "single",
+    "text": "Vilken färg är ej godkänd hos rasen Tysk Schäferhund enligt rasstandarden?",
+    "options": [
+      "Grå",
+      "Svart",
+      "Vit",
+      "Svart med tecken"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 8,
+    "type": "multiple",
+    "text": "Vilka av dessa alternativ är giftiga för en hund att äta?",
+    "options": [
+      "Keso",
+      "Vindruvor",
+      "Nötter",
+      "Vitkål"
+    ],
+    "answer": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9,
+    "type": "boolean",
+    "text": "Hundar kan inte se färger, utan uppfattar allt i en svartvit färgskala.",
+    "answer": false
+  },
+  {
+    "id": 10,
+    "type": "scale",
+    "text": "Hur mycket tycker du om hundar?",
+    "min": 0,
+    "max": 10,
+    "minLabel": "Avskyr",
+    "maxLabel": "Avgudar" 
+  }
+]

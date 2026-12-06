@@ -1,5 +1,7 @@
+
 # Quizmotor
-A quizmotor as a JavaScript project for JavaScript 1.
+
+Quizmotor for JavaScript 1.
 
 ## Information
 This quizmotor uses data from a json file to render quiz-questions on a website. It works with 5 different types of questions: single, multiple, boolean, text and scale.
@@ -20,56 +22,57 @@ The quizmotor uses data from a json-file. Import the file with the "const QUESTI
 The answers for single and multiple questions are written in index numbers, so if the question has 4 options to choose between these are named 0, 1, 2 and 3. Make sure you write the answer as the correct options index for the score count to be correct. 
 
 The json uses this structure:
-- [
-- {
--  "id": 1,
--   "type": "single",
--   "text": "Question text here",
--   "options": [
--   "option 1",
--   "option 2",
--   "option 3",
--   "option 4"
--   ],
--   "answer": 3
--   },
--   {
--   "id": 3,
--   "type": "multiple",
--   text": "Question text here",
--   options": [
--   "option 1",
--   "option 2",
--   "option 3",
--   "option 4"
--    ],
--   answer": [
--   1,
--   3
--   ]
--   {
--   "id": 5,
--   "type": "text",
--   "text": "Question text here",
--   "answer": "Correct answer",
--   "placeholder": "Placeholder text here..."
--   },
--   {
--   "id": 6,
--   "type": "boolean",
--   "text": "Question text here",
--   "answer": false
--   },
--   {
--   "id": 10,
--   "type": "scale",
--   "text": "Question text here",
--   "min": 0,
--   "max": 10,
--   "minLabel": "Hate",
--   "maxLabel": "Love"
--   }
--   ]
+[
+  {
+    "id": 1,
+    "type": "single",
+    "text": "Question text here",
+    "options": [
+      "option 1",
+      "option 2",
+      "option 3",
+      "option 4"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 3,
+    "type": "multiple",
+    "text": "Question text here",
+    "options": [
+      "option 1",
+      "option 2",
+      "option 3",
+      "option 4"
+    ],
+    "answer": [
+      1,
+      3
+    ]
+  },
+    {
+    "id": 5,
+    "type": "text",
+    "text": "Question text here",
+    "answer": "Correct answer",
+    "placeholder": "Placeholder text here..."
+  },
+    {
+    "id": 6,
+    "type": "boolean",
+    "text": "Question text here",
+    "answer": false
+  },
+    {
+    "id": 10,
+    "type": "scale",
+    "text": "Question text here",
+    "min": 0,
+    "max": 10,
+    "minLabel": "Hate",
+    "maxLabel": "Love" 
+  }
+]
 
 Remember to place evaluation questions for feedbacks as the last question to prevent it from being shuffled. If you do not wish for the quiz to shuffle at all, comment out row 815.
 
